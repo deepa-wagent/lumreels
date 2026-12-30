@@ -50,9 +50,9 @@ Sau đó dán key Anthropic, hoặc dùng Claude Code hay model chạy trên má
 </p>
 
 <p align="center">
-  <b>Đối tác đăng bài: Zernio.</b> Đăng video đã dựng từ tab <b>Đăng</b> lên TikTok, YouTube, Facebook, X và nền tảng khác. Bọn mình đã đăng thử cả bốn qua LumReels.<br>
+  <b>Nhà tài trợ và đối tác đăng bài: Zernio.</b> Đăng video đã dựng từ tab <b>Đăng</b> lên TikTok, YouTube, Facebook, X và nền tảng khác. Bọn mình đã đăng thử cả bốn qua LumReels.<br>
   2 tài khoản kết nối đầu tiên miễn phí. Đăng lên X tính phí riêng theo từng lần gọi API, trừ vào số dư Zernio của bạn.<br>
-  <sub>Link Zernio trong README này là link giới thiệu (affiliate): Lumtek nhận hoa hồng nếu bạn trả phí qua link. Cách cài: <a href="#đăng-qua-zernio">Đăng qua Zernio</a>.</sub>
+  <sub>Zernio tài trợ LumReels. Link Zernio trong README này cũng là link giới thiệu (affiliate): Lumtek nhận hoa hồng nếu bạn trả phí qua link. Cách cài: <a href="#đăng-qua-zernio">Đăng qua Zernio</a>.</sub>
 </p>
 
 ---
@@ -284,7 +284,7 @@ Agent: tool MCP `make_launch_video` (*"làm video ra mắt cho repo này"*).
 
 ## Đăng qua Zernio
 
-Đăng video đã dựng lên TikTok, Instagram Reels, YouTube Shorts và nền tảng khác qua [Zernio](https://zernio.link/nam-nguyen) (đối tác đăng bài; 2 tài khoản kết nối đầu tiên miễn phí; đây là link giới thiệu, Lumtek nhận hoa hồng nếu bạn trả phí).
+Đăng video đã dựng lên TikTok, Instagram Reels, YouTube Shorts và nền tảng khác qua [Zernio](https://zernio.link/nam-nguyen) (nhà tài trợ và đối tác đăng bài; 2 tài khoản kết nối đầu tiên miễn phí; đây là link giới thiệu, Lumtek nhận hoa hồng nếu bạn trả phí).
 
 1. [Tạo tài khoản Zernio](https://zernio.link/nam-nguyen), kết nối tài khoản mạng xã hội trên zernio.com, rồi tạo khoá API (Dashboard > API keys).
 2. Trong app mở tab **Đăng**, dán khoá (`sk_…` hoặc khoá giới hạn quyền `zrk_…`), bấm *Lưu và kiểm khoá*. Khoá được kiểm trước, dùng được mới lưu: dán nhầm khoá hỏng không đè khoá đang chạy. Khoá nằm ở `~/.lumreels/credentials.json` (hoặc đặt biến `ZERNIO_API_KEY`).
